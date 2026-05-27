@@ -1,0 +1,17 @@
+[
+  {
+    "username": "IlliaB",
+    "password": "illia2008",
+    "role": "student"
+  },
+  {
+    "username": "IlliaBilusiak",
+    "password": "illiaAdmin",
+    "role": "admin"
+  },
+  {
+    "username": "Lev",
+    "password": "12345",
+    "role": "admin"
+  }
+]

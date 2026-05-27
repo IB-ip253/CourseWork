@@ -1,0 +1,107 @@
+[
+    {
+        "title": "Python Basics",
+        "questions": [
+            {
+                "text": "Which function is used to display the information?",
+                "options": [
+                    "echo()",
+                    "print()",
+                    "show()",
+                    "write()"
+                ],
+                "correct_answer": 2
+            },
+            {
+                "text": "Which data type is an array?",
+                "options": [
+                    "int",
+                    "list",
+                    "float",
+                    "str"
+                ],
+                "correct_answer": 2
+            },
+            {
+                "text": "Which symbol is used to write comments in Python?",
+                "options": [
+                    "//",
+                    "#",
+                    "/* */",
+                    "<!-- -->"
+                ],
+                "correct_answer": 1
+            },
+            {
+                "text": "What is the correct file extension for Python files?",
+                "options": [
+                    ".py",
+                    ".python",
+                    ".py",
+                    ".pyt"
+                ],
+                "correct_answer": 1
+            }
+        ]
+    },
+    {
+        "title": "JS basics",
+        "questions": [
+            {
+                "text": "What is JavaScript used for?",
+                "options": [
+                    "for games",
+                    "for creating a dynamic websites",
+                    "for fun",
+                    "for nothing"
+                ],
+                "correct_answer": 2
+            },
+            {
+                "text": "How many tenses in English?",
+                "options": [
+                    "3",
+                    "5",
+                    "12",
+                    "6"
+                ],
+                "correct_answer": 3
+            }
+        ]
+    },
+    {
+        "title": "translation of words",
+        "questions": [
+            {
+                "text": "The correct tranlation for \"Bird\" is ...",
+                "options": [
+                    "пташка",
+                    "носоріг",
+                    "собака",
+                    "тигр"
+                ],
+                "correct_answer": 1
+            },
+            {
+                "text": "The correct translation for \"Horse\"",
+                "options": [
+                    "метелик",
+                    "будинок",
+                    "кінь",
+                    "слон"
+                ],
+                "correct_answer": 3
+            },
+            {
+                "text": "The correct translation for \"book\" is ...",
+                "options": [
+                    "зошит",
+                    "ноутбук",
+                    "ключі",
+                    "книга"
+                ],
+                "correct_answer": 4
+            }
+        ]
+    }
+]

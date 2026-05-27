@@ -1,0 +1,26 @@
+[
+    {
+        "username": "IlliaB",
+        "test_title": "Python Basics",
+        "score": 2,
+        "total": 2
+    },
+    {
+        "username": "IlliaB",
+        "test_title": "JS basics",
+        "score": 2,
+        "total": 2
+    },
+    {
+        "username": "IlliaB",
+        "test_title": "Python Basics",
+        "score": 4,
+        "total": 4
+    },
+    {
+        "username": "IlliaB",
+        "test_title": "translation of words",
+        "score": 3,
+        "total": 3
+    }
+]
